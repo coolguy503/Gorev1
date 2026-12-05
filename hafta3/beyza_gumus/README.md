@@ -3,6 +3,7 @@
 # Hafta 3 Gömülü C'ye Giriş - Bit ve Register Manipülasyonu
 
 ## Görev 1 
+- Geçen haftaki python kodunu C ile yazdım.
 
 ## Görev 2 - Bit İşlemleri
 
@@ -21,3 +22,11 @@
  
 ## Görev 3 - Register ile Led (Wokwi)
 ### Görev 3: https://wokwi.com/projects/482419622687781889
+
+## Görev 4
+### Görev 4: https://wokwi.com/projects/482507371095865345
+### Debounce Kaldırılınca Ne Oldu?
+- Debounce'u (`20 ms`) kaldırınca tek basışta bile buton mekanik sıçrama yaptığı için işlemci birden fazla basılmış gibi algıladı ve LED kararsız yanıp söndü (bazen hiç değişmemiş gibi eski haline döndü).
+
+## Nerede Zorlandım?
+- Bitwise işlemlerinin mantığını anlama ve c ile kod yazma kısmında zorlandım.
